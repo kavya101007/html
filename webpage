@@ -1,0 +1,21 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<style>
+body{background-color:grey;}
+h1,h2,h3{color:white;text-align:center;}
+</style>
+</head>
+<body>
+<h1>IMAGE</h1>
+<img src="C:\Users\kr856\OneDrive\Pictures\Screenshots\d7db090a-3f5b-4f36-92a2-0eec47097dac.jpg" width="20%" height="20%">
+<h2>VIDEO</h2>
+<video width="20%" height="20%" controls>
+<source src="C:\Users\kr856\Downloads\VID_20251028_095142_735.mp4">
+</video>
+<h3>AUDIO</h3>
+<audio controls>
+<source src="C:\Users\kr856\OneDrive\Desktop\kkk\_Nee_Partha_Vizhigal_Ringtone_(by Fringster.com).mp3"
+</audio>
+</body>
+</html>
